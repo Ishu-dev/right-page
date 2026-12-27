@@ -1,0 +1,363 @@
+[
+{
+"answer": [
+12
+],
+"proof": "right to correction, completion, updating and erasure",
+"en": "Can I make a company delete everything it knows about me?",
+"hi": "kya main company se apni saari jaankari mitwa sakta hoon?",
+"dev": "क्या मैं कंपनी से अपनी सारी जानकारी मिटवा सकता हूँ?"
+},
+{
+"answer": [
+12
+],
+"proof": "correct the inaccurate or misleading",
+"en": "An app has my birthday wrong. Do they have to fix it?",
+"hi": "app mein meri janam tithi galat hai, kya unhe theek karni padegi?",
+"dev": "ऐप में मेरी जन्म तिथि गलत है, क्या उन्हें ठीक करनी पड़ेगी?"
+},
+{
+"answer": [
+11
+],
+"proof": "summary of personal data",
+"en": "How do I find out what a website has on me?",
+"hi": "website ke paas mere baare mein kya kya hai, kaise pata karun?",
+"dev": "वेबसाइट के पास मेरे बारे में क्या क्या है, कैसे पता करूँ?"
+},
+{
+"answer": [
+11
+],
+"proof": "identities of all other Data Fiduciaries",
+"en": "Can I ask who my details were passed on to?",
+"hi": "meri details kis kis ko di gayi, kya main pooch sakta hoon?",
+"dev": "मेरी डिटेल्स किस किस को दी गई, क्या मैं पूछ सकता हूँ?"
+},
+{
+"answer": [
+6
+],
+"proof": "right to withdraw her consent at any time",
+"en": "I said yes earlier but changed my mind. Can I back out?",
+"hi": "pehle haan bol diya tha, ab mann badal gaya, kya mana kar sakta hoon?",
+"dev": "पहले हाँ बोल दिया था, अब मन बदल गया, क्या मना कर सकता हूँ?"
+},
+{
+"answer": [
+6
+],
+"proof": "free, specific, informed",
+"en": "Is a pre-ticked box enough to count as my permission?",
+"hi": "pehle se tick kiya hua box kya meri ijazat maana jayega?",
+"dev": "पहले से टिक किया हुआ बॉक्स क्या मेरी इजाज़त माना जाएगा?"
+},
+{
+"answer": [
+6
+],
+"proof": "phone contact list is not necessary",
+"en": "A doctor app wants my contacts list. Is that allowed?",
+"hi": "doctor wali app mere phone ke contacts maang rahi hai, kya yeh sahi hai?",
+"dev": "डॉक्टर वाली ऐप मेरे फोन के कॉन्टैक्ट्स माँग रही है, क्या यह सही है?"
+},
+{
+"answer": [
+5
+],
+"proof": "accompanied or preceded by a notice",
+"en": "What must a business tell me before it collects my information?",
+"hi": "jaankari lene se pehle company ko mujhe kya batana zaroori hai?",
+"dev": "जानकारी लेने से पहले कंपनी को मुझे क्या बताना ज़रूरी है?"
+},
+{
+"answer": [
+5,
+6
+],
+"proof": "any language specified in the Eighth Schedule",
+"en": "Can I read the privacy message in Bengali or Tamil?",
+"hi": "kya privacy wala message mujhe hindi ya bangla mein mil sakta hai?",
+"dev": "क्या प्राइवेसी वाला मैसेज मुझे हिंदी या बांग्ला में मिल सकता है?"
+},
+{
+"answer": [
+14
+],
+"proof": "in the event of death or incapacity",
+"en": "Who looks after my online information once I die?",
+"hi": "mere marne ke baad meri online jaankari kaun sambhalega?",
+"dev": "मेरे मरने के बाद मेरी ऑनलाइन जानकारी कौन संभालेगा?"
+},
+{
+"answer": [
+13
+],
+"proof": "readily available means of grievance",
+"en": "Where do I complain first if a shop misuses my number?",
+"hi": "dukaan ne mera number galat use kiya, pehle shikayat kahan karun?",
+"dev": "दुकान ने मेरा नंबर गलत यूज़ किया, पहले शिकायत कहाँ करूँ?"
+},
+{
+"answer": [
+9
+],
+"proof": "verifiable consent of the parent",
+"en": "Does a gaming app need mum or dad's okay for a 12 year old?",
+"hi": "12 saal ke bachche ke liye game app ko maa baap ki permission chahiye kya?",
+"dev": "12 साल के बच्चे के लिए गेम ऐप को माँ बाप की परमिशन चाहिए क्या?"
+},
+{
+"answer": [
+9
+],
+"proof": "targeted advertising directed at children",
+"en": "Are personalised ads for kids banned?",
+"hi": "kya bachchon ko unke hisaab se ads dikhana mana hai?",
+"dev": "क्या बच्चों को उनके हिसाब से ऐड्स दिखाना मना है?"
+},
+{
+"answer": [
+8
+],
+"proof": "intimation of such breach",
+"en": "We were hacked. Whom do we have to inform?",
+"hi": "humara system hack ho gaya, kisko batana padega?",
+"dev": "हमारा सिस्टम हैक हो गया, किसको बताना पड़ेगा?"
+},
+{
+"answer": [
+8
+],
+"proof": "reasonable security safeguards",
+"en": "Do small firms have to protect customer records from leaks?",
+"hi": "kya chhoti company ko bhi customer ka data leak hone se bachana padega?",
+"dev": "क्या छोटी कंपनी को भी कस्टमर का डेटा लीक होने से बचाना पड़ेगा?"
+},
+{
+"answer": [
+8
+],
+"proof": "erase personal data, upon the Data Principal withdrawing",
+"en": "How long may an online store hold on to my details after I stop using it?",
+"hi": "maine shopping site use karna band kar diya, woh meri details kab tak rakh sakte hain?",
+"dev": "मैंने शॉपिंग साइट यूज़ करना बंद कर दिया, वह मेरी डिटेल्स कब तक रख सकते हैं?"
+},
+{
+"answer": [
+8
+],
+"proof": "only under a valid contract",
+"en": "Can we hand payroll work to an outside vendor without paperwork?",
+"hi": "kya hum bina likha padhi ke bahar ke vendor ko salary ka kaam de sakte hain?",
+"dev": "क्या हम बिना लिखा पढ़ी के बाहर के वेंडर को सैलरी का काम दे सकते हैं?"
+},
+{
+"answer": [
+45
+],
+"proof": "two hundred and fifty crore",
+"en": "What is the biggest fine for poor security?",
+"hi": "kharab security par sabse bada jurmana kitna hai?",
+"dev": "खराब सिक्योरिटी पर सबसे बड़ा जुर्माना कितना है?"
+},
+{
+"answer": [
+45
+],
+"proof": "ten thousand rupees",
+"en": "How much can an ordinary person be fined?",
+"hi": "aam aadmi par kitna fine lag sakta hai?",
+"dev": "आम आदमी पर कितना फाइन लग सकता है?"
+},
+{
+"answer": [
+33
+],
+"proof": "nature, gravity and duration",
+"en": "What is considered when deciding how much a firm must pay as a penalty?",
+"hi": "company kitna jurmana degi, yeh kis baat par tay hota hai?",
+"dev": "कंपनी कितना जुर्माना देगी, यह किस बात पर तय होता है?"
+},
+{
+"answer": [
+34
+],
+"proof": "Consolidated Fund of India",
+"en": "Who gets the money collected from fines?",
+"hi": "jurmane ka paisa kiske paas jata hai?",
+"dev": "जुर्माने का पैसा किसके पास जाता है?"
+},
+{
+"answer": [
+15
+],
+"proof": "false or frivolous grievance",
+"en": "Can I get in trouble for filing a fake complaint?",
+"hi": "jhoothi shikayat karne par kya mujhe dikkat ho sakti hai?",
+"dev": "झूठी शिकायत करने पर क्या मुझे दिक्कत हो सकती है?"
+},
+{
+"answer": [
+15
+],
+"proof": "not to impersonate another person",
+"en": "Is it wrong to sign up using somebody else's name?",
+"hi": "kisi aur ke naam se account banana galat hai kya?",
+"dev": "किसी और के नाम से अकाउंट बनाना गलत है क्या?"
+},
+{
+"answer": [
+16
+],
+"proof": "outside India as may be so notified",
+"en": "Can my records be stored on servers in America?",
+"hi": "kya mera data america ke server par rakha ja sakta hai?",
+"dev": "क्या मेरा डेटा अमेरिका के सर्वर पर रखा जा सकता है?"
+},
+{
+"answer": [
+3
+],
+"proof": "outside the territory of India, if such processing",
+"en": "Does this law cover a foreign website selling to Indians?",
+"hi": "videshi website jo india mein bechti hai, kya us par yeh kanoon lagta hai?",
+"dev": "विदेशी वेबसाइट जो इंडिया में बेचती है, क्या उस पर यह कानून लगता है?"
+},
+{
+"answer": [
+3
+],
+"proof": "personal or domestic purpose",
+"en": "Do I break the law by keeping my friends' numbers in my own diary app?",
+"hi": "dosto ke number apne phone mein rakhna kya kanoon todna hai?",
+"dev": "दोस्तों के नंबर अपने फोन में रखना क्या कानून तोड़ना है?"
+},
+{
+"answer": [
+3
+],
+"proof": "made publicly available",
+"en": "Is something I posted openly on social media still protected?",
+"hi": "jo maine khud social media par sabke liye daala, kya woh bhi surakshit hai?",
+"dev": "जो मैंने खुद सोशल मीडिया पर सबके लिए डाला, क्या वह भी सुरक्षित है?"
+},
+{
+"answer": [
+7
+],
+"proof": "medical emergency",
+"en": "Can a hospital use my records if I arrive unconscious?",
+"hi": "main behosh hoon to kya hospital meri jaankari bina pooche use kar sakta hai?",
+"dev": "मैं बेहोश हूँ तो क्या हॉस्पिटल मेरी जानकारी बिना पूछे यूज़ कर सकता है?"
+},
+{
+"answer": [
+7
+],
+"proof": "purposes of employment",
+"en": "May my boss use my details without asking each time?",
+"hi": "kya mera boss har baar pooche bina meri details use kar sakta hai?",
+"dev": "क्या मेरा बॉस हर बार पूछे बिना मेरी डिटेल्स यूज़ कर सकता है?"
+},
+{
+"answer": [
+7
+],
+"proof": "subsidy, benefit, service, certificate",
+"en": "Can a ministry use old records to check if I qualify for a scheme?",
+"hi": "sarkar purane record dekh kar yojana ke liye meri eligibility check kar sakti hai kya?",
+"dev": "सरकार पुराने रिकॉर्ड देख कर योजना के लिए मेरी एलिजिबिलिटी चेक कर सकती है क्या?"
+},
+{
+"answer": [
+10
+],
+"proof": "Data Protection Officer who shall",
+"en": "Which firms must hire someone in charge of privacy?",
+"hi": "kaun si companies ko privacy ke liye alag officer rakhna padta hai?",
+"dev": "कौन सी कंपनीज़ को प्राइवेसी के लिए अलग ऑफिसर रखना पड़ता है?"
+},
+{
+"answer": [
+10
+],
+"proof": "independent data auditor",
+"en": "Do big tech platforms need outside checks on how they treat data?",
+"hi": "badi tech companies ki bahar se jaanch zaroori hai kya?",
+"dev": "बड़ी टेक कंपनीज़ की बाहर से जाँच ज़रूरी है क्या?"
+},
+{
+"answer": [
+17
+],
+"proof": "including startups",
+"en": "Do new young companies get any relaxation?",
+"hi": "nayi startup ko koi chhoot milti hai kya?",
+"dev": "नई स्टार्टअप को कोई छूट मिलती है क्या?"
+},
+{
+"answer": [
+17
+],
+"proof": "defaulted in payment",
+"en": "I stopped paying my EMI. Can the bank dig into my finances?",
+"hi": "maine EMI dena band kar diya, kya bank meri property aur paise ki jaankari nikaal sakta hai?",
+"dev": "मैंने ईएमआई देना बंद कर दिया, क्या बैंक मेरी प्रॉपर्टी और पैसे की जानकारी निकाल सकता है?"
+},
+{
+"answer": [
+17
+],
+"proof": "research, archiving or statistical",
+"en": "Can a university study people's data for a survey?",
+"hi": "university survey ke liye logon ka data use kar sakti hai kya?",
+"dev": "यूनिवर्सिटी सर्वे के लिए लोगों का डेटा यूज़ कर सकती है क्या?"
+},
+{
+"answer": [
+29
+],
+"proof": "sixty days",
+"en": "I disagree with the ruling. How many days do I have to challenge it?",
+"hi": "faisla galat laga, kitne din mein uske khilaf ja sakte hain?",
+"dev": "फैसला गलत लगा, कितने दिन में उसके खिलाफ जा सकते हैं?"
+},
+{
+"answer": [
+31
+],
+"proof": "mediation",
+"en": "Can a dispute be settled by talking it out instead of a hearing?",
+"hi": "kya jhagda baat cheet se suljh sakta hai, bina sunwai ke?",
+"dev": "क्या झगड़ा बातचीत से सुलझ सकता है, बिना सुनवाई के?"
+},
+{
+"answer": [
+39
+],
+"proof": "No civil court",
+"en": "Can I sue in my local court instead?",
+"hi": "kya main apne sheher ki adalat mein case kar sakta hoon?",
+"dev": "क्या मैं अपने शहर की अदालत में केस कर सकता हूँ?"
+},
+{
+"answer": [
+19
+],
+"proof": "special knowledge or practical experience",
+"en": "Who is qualified to sit on the panel that hears cases?",
+"hi": "case sunne wale panel mein kaun log baith sakte hain?",
+"dev": "केस सुनने वाले पैनल में कौन लोग बैठ सकते हैं?"
+},
+{
+"answer": [
+37
+],
+"proof": "blocking",
+"en": "Can the government shut off a website that keeps breaking the rules?",
+"hi": "baar baar niyam todne wali website ko sarkar band kar sakti hai kya?",
+"dev": "बार बार नियम तोड़ने वाली वेबसाइट को सरकार बंद कर सकती है क्या?"
+}
+]

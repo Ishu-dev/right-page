@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Right Page: does AI search find the right section when you ask in Hinglish?</title>
+<meta name="description" content="40 everyday questions about India's data protection law, asked in English, Hinglish and Hindi, to see which search finds the right section.">
+<meta property="og:title" content="Right Page"><meta property="og:description" content="The same question in English, Hinglish and Hindi. Watch the right section of the law appear and vanish."><meta property="og:image" content="https://ishu-dev.github.io/right-page/cover.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23cfe0c8'/><rect x='8' y='5' width='16' height='22' fill='%23fff'/><rect x='10' y='13' width='12' height='5' fill='%23ffd92e'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Rozha+One&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><h1>Right Page</h1><p>Ask India's data protection law a question. Then ask it again in another script.</p></header>
+<section class="desk">
+  <div class="ask">
+    <p class="q" id="q" aria-live="polite"></p>
+    <div class="seg" role="group" aria-label="Script" id="langs"></div>
+    <div class="seg small" role="group" aria-label="Search" id="setups"></div>
+    <p class="verdict" id="verdict" aria-live="polite"></p>
+    <button id="next" type="button">Another question</button>
+  </div>
+  <ol class="sheets" id="sheets" aria-label="Top three sections found"></ol>
+</section>
+<section class="score">
+  <h2 id="head"></h2>
+  <p class="key"><span class="cell on"></span> right section in the top three <span class="cell"></span> missed</p>
+  <div id="rows"></div>
+  <details><summary>All ten setups as a table</summary><div class="wide"><table id="table"></table></div></details>
+</section>
+<section class="own">
+  <h2>Try your own question</h2>
+  <form id="own"><label for="mine">Question in any script</label><input id="mine" autocomplete="off" maxlength="200" placeholder="meri photo bina pooche use ki"><button>Search</button></form>
+  <p id="load">The first search downloads the chosen model from Hugging Face. Your question stays in this browser.</p>
+</section>
+</main>
+<footer><p>Text: the Digital Personal Data Protection Act, 2023, as published in the Gazette of India. This tests search. It is not legal advice, and the Act may have changed since. An AI assistant wrote and labelled all 40 questions, and no lawyer has checked them. <a href="https://github.com/Ishu-dev/right-page">Code, questions and method</a></p></footer>
+<script type="module" src="app.js"></script></body></html>
